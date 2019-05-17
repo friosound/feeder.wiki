@@ -13,7 +13,7 @@ if the password  are not the same registration form is dispayed with an error me
 
 After typing the tweet and clicking the submit button, the page is refreshed and the new tweet  is displayed before the input form
 
-As a registred user , after visiting the main page , i first should login into the system. For that i  would like to press on the 'Sign in' button link in the upper right corner.
+As a registered user , after visiting the main page , i first should login into the system. For that i  would like to press on the 'Sign in' button link in the upper right corner.
 
 on the login form i should be able to write down my login name and the password.After clicking on the 'sign in ' button at the end of the form, i  will redirected to the main page, if everything is correct.
 
