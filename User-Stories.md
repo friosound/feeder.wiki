@@ -21,3 +21,6 @@ If the login or password not correct , the same login form is displayed with the
 
 After typing the tweet and clicking the submit button, the page is refreshed and the new tweet is displayed before the input form
 
+As a a register user , after logging into the system , i may wan't to delete my previous tweet . For that , after a sucesfull login operation  for  every twit on the main page  we have a small delete button . After clicking on that button > the associated twit is removed
+
+As a an administrator  ,i may delete my every twit on the system. After a sucesfull login operation  for  every twit on the main page  we have a small delete button . After clicking on that button > the associated twit is removed
