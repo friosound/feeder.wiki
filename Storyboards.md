@@ -1,2 +1,2 @@
-* [First Sprint] (https://github.com/toksaitov/birder/wiki/storyboards)
+* [First Sprint](https://github.com/toksaitov/birder/wiki/storyboards)
 * [Second Sprint]
